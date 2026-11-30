@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="../Infrastructure/Learning.Infrastructure.csproj" />
+  <Project Path="../Learning.Application/Learning.Application.csproj" />
+  <Project Path="../Learning.Model/Learning.Model.csproj" />
+  <Project Path="Learning.Api.csproj" />
+</Solution>
